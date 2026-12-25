@@ -1,12 +1,7 @@
 {
-  "version": "v15.9",
-  "updatedAt": "2026-12-25 05:28:35 GMT+7",
-  "syncMode": "YouTube RSS",
-  "channelId": "UC2rHC9LmZ1AGP9HoQjWE42Q",
-  "channelName": "Hidden Sages Path",
-  "channelUrl": "https://www.youtube.com/channel/UC2rHC9LmZ1AGP9HoQjWE42Q",
-  "totalVideos": 0,
-  "totalGuides": 0,
-  "guides": {},
+  "updatedAt": "",
+  "channelName": "Tên Kênh YouTube Của Bạn",
+  "channelUrl": "",
+  "totalPublicVideos": 0,
   "videos": {}
 }
